@@ -24,6 +24,25 @@ const userSchema = new mongoose.Schema(
       minlength: 6,
       select: false,
     },
+
+    // Membership Plan
+    plan: {
+      type: String,
+      enum: ["Free", "Pro"],
+      default: "Free",
+    },
+
+    // Pro Membership Status
+    isPro: {
+      type: Boolean,
+      default: false,
+    },
+
+    // Pro Activation Date
+    proActivatedAt: {
+      type: Date,
+      default: null,
+    },
   },
   {
     timestamps: true,

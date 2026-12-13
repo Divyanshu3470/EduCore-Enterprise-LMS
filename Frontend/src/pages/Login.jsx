@@ -149,7 +149,7 @@ const Login = () => {
         <p
           className="
             mt-1
-            mb-8
+            mb-8x
             text-sm
             text-slate-500
           "
